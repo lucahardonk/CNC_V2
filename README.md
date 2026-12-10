@@ -4,7 +4,7 @@ A small 3-axis CNC that I designed and built with 3D-printed parts, an Arduino U
 
 ![Type: Personal project](https://img.shields.io/badge/Type-Personal%20project-blue)
 ![Status: Finished](https://img.shields.io/badge/Status-Finished-brightgreen)
-![Category: Embedded](https://img.shields.io/badge/Category-Embedded-purple)
+![Category: Robotics](https://img.shields.io/badge/Category-Robotics-red)
 ![Arduino](https://img.shields.io/badge/Arduino-Uno-00979D?logo=arduino&logoColor=white)
 ![GRBL](https://img.shields.io/badge/Firmware-GRBL-lightgrey)
 ![3D printed](https://img.shields.io/badge/Parts-3D%20printed-orange)
